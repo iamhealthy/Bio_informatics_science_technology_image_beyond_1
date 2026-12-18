@@ -19,7 +19,8 @@ R包最早带有六边形徽标（hex logo）可追溯至2014年[@Hadley2025]。
 
 ## 2. hexSticker的安装
 
-```{r, eval = FALSE}
+```{r}
+#| eval: false
 remotes::install_github("emilioxavier/hexSticker")
 packageVersion("hexSticker")
 [1] ‘0.5.2’
@@ -38,10 +39,12 @@ packageVersion("hexSticker")
 ## 3. 今卡生物的hex logo
 
 ```{r}
+#| eval: false
 library(hexSticker)
 ```
 
 ```{r}
+#| eval: false
 #| warning: false
 genecard_bio <- "images/genecard-bio_logo.png"
 genecard_bio |> sticker(package = "GeneCard-Bio", 
@@ -63,6 +66,7 @@ genecard_bio |> sticker(package = "GeneCard-Bio",
 ## 4. 今卡生物图像的hex logo
 
 ```{r}
+#| eval: false
 #| warning: false
 genecard_bioimage <- "images/genecard-bioimage_logo.png"
 genecard_bioimage |> sticker(package = "GeneCard-BioImage", 

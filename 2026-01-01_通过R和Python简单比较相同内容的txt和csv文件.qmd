@@ -25,7 +25,7 @@ lang: en
 ```{r}
 #| warning: false
 
-# R v4.5.2
+# R v4.5.3
 
 # Load packages
 readr |> library()
@@ -74,21 +74,10 @@ csv_file[10, 30] == txt_file[10, 30]
 
 ## 2. 通过Python简单比较
 
-```{r}
-#| echo: false
-
-# R v4.5.2
-
-# This will ensure that python code will be executed in the conda environment of base.
-
-reticulate |> library() # load reticulate package
-"base" |> use_condaenv() # use conda base environment
-```
-
 ```{python}
 #| warning: false
 
-# Python 3.13.9
+# Python 3.13.18
 
 # Load packages
 import pandas as pd

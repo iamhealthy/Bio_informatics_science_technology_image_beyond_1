@@ -884,6 +884,10 @@ div.csl-indent {
 <h2 class="anchored" data-anchor-id="用tidyplots包做柱状图">3. 用tidyplots包做柱状图</h2>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyplots) <span class="co"># 加载tidyplots包</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>tidyplots 0.4.0.9000
+In publications, please cite: https://doi.org/10.1002/imt2.70018</code></pre>
+</div>
 </div>
 <p>Tidyplots包的作者：Jan Broder Engler</p>
 <center>
@@ -895,22 +899,22 @@ div.csl-indent {
 </div>
 </center>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>tbl <span class="sc">|&gt;</span> </span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tidyplot</span>(<span class="at">x =</span> file_name, <span class="at">y =</span> Band_ratio, <span class="at">color =</span> file_name) <span class="sc">|&gt;</span> </span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_bar</span>() <span class="sc">|&gt;</span> </span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_value</span>(<span class="at">color =</span> <span class="st">"black"</span>, <span class="at">accuracy =</span> <span class="fl">0.01</span>, <span class="at">fontsize =</span> <span class="dv">8</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_data_points</span>(<span class="at">color =</span> <span class="st">"black"</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_line</span>(<span class="at">group =</span> <span class="dv">1</span>, <span class="at">color =</span> <span class="st">"black"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_x_axis_title</span>(<span class="st">"Increased exposure time"</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_y_axis_title</span>(<span class="st">"Band ratio (upper band / lower band)"</span>) <span class="sc">|&gt;</span>   </span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_x_axis</span>(<span class="at">rotate_labels =</span> <span class="dv">45</span>) <span class="sc">|&gt;</span> </span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_y_axis</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fu">max</span>(tbl<span class="sc">$</span>Band_ratio) <span class="sc">+</span> <span class="fl">0.5</span>), <span class="at">breaks =</span> <span class="fu">c</span>(<span class="fu">seq</span>(<span class="dv">0</span>, <span class="fu">max</span>(tbl<span class="sc">$</span>Band_ratio) <span class="sc">+</span> <span class="fl">0.5</span>, <span class="fl">0.5</span>))) <span class="sc">|&gt;</span>  </span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename_x_axis_labels</span>(<span class="at">new_names =</span> <span class="fu">c</span>(<span class="st">"20240104-3"</span> <span class="ot">=</span> <span class="st">"Exposure 1"</span>,</span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-4"</span> <span class="ot">=</span> <span class="st">"Exposure 2"</span>,</span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-5"</span> <span class="ot">=</span> <span class="st">"Exposure 3"</span>,</span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-6"</span> <span class="ot">=</span> <span class="st">"Exposure 4"</span>,</span>
-<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-7"</span> <span class="ot">=</span> <span class="st">"Exposure 5"</span>)) <span class="sc">|&gt;</span> </span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">remove_legend</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>tbl <span class="sc">|&gt;</span> </span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">tidyplot</span>(<span class="at">x =</span> file_name, <span class="at">y =</span> Band_ratio, <span class="at">color =</span> file_name) <span class="sc">|&gt;</span> </span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_bar</span>() <span class="sc">|&gt;</span> </span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_value</span>(<span class="at">color =</span> <span class="st">"black"</span>, <span class="at">accuracy =</span> <span class="fl">0.01</span>, <span class="at">fontsize =</span> <span class="dv">8</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_data_points</span>(<span class="at">color =</span> <span class="st">"black"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_mean_line</span>(<span class="at">group =</span> <span class="dv">1</span>, <span class="at">color =</span> <span class="st">"black"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_x_axis_title</span>(<span class="st">"Increased exposure time"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_y_axis_title</span>(<span class="st">"Band ratio (upper band / lower band)"</span>) <span class="sc">|&gt;</span>   </span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_x_axis</span>(<span class="at">rotate_labels =</span> <span class="dv">45</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">adjust_y_axis</span>(<span class="at">limits =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="fu">max</span>(tbl<span class="sc">$</span>Band_ratio) <span class="sc">+</span> <span class="fl">0.5</span>), <span class="at">breaks =</span> <span class="fu">c</span>(<span class="fu">seq</span>(<span class="dv">0</span>, <span class="fu">max</span>(tbl<span class="sc">$</span>Band_ratio) <span class="sc">+</span> <span class="fl">0.5</span>, <span class="fl">0.5</span>))) <span class="sc">|&gt;</span>  </span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rename_x_axis_labels</span>(<span class="at">new_names =</span> <span class="fu">c</span>(<span class="st">"20240104-3"</span> <span class="ot">=</span> <span class="st">"Exposure 1"</span>,</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-4"</span> <span class="ot">=</span> <span class="st">"Exposure 2"</span>,</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-5"</span> <span class="ot">=</span> <span class="st">"Exposure 3"</span>,</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-6"</span> <span class="ot">=</span> <span class="st">"Exposure 4"</span>,</span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>                                     <span class="st">"20240104-7"</span> <span class="ot">=</span> <span class="st">"Exposure 5"</span>)) <span class="sc">|&gt;</span> </span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">remove_legend</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">

@@ -5,19 +5,25 @@
 内容可能涉及：
 
 - **R**；
-    - tidyverse;
-    - RColorBrewer;
-    - patchwork;
-    - pracma;
-    - terra;
-    - grid;
-    - tidyplots;
-    - hexSticker;
-    - magick;
-    - ggforce;
-    - ggstar;
-    - fs;
-    - sf
+
+```{r}
+#| code-fold: true
+r_version <- R.version.string
+r_packages_versions <- tibble::tibble(
+  r_package = c(
+    "tidyverse", "RColorBrewer", "patchwork", "pracma", "terra",
+    "grid", "tidyplots", "magick", "ggforce", "pak",
+    "ggstar", "fs", "sf", "hexSticker"
+  ),
+  version = purrr::map_chr(
+    .x = r_package,
+    .f = \(x) as.character(packageVersion(x))
+  )
+)
+
+r_version
+r_packages_versions
+```
 - **QuPath**；
 - **生物医学相关的科技**；
 - **生物图像处理**；

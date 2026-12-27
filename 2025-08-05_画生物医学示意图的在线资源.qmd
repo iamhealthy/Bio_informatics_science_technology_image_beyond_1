@@ -27,7 +27,7 @@ lang: en
 
 * SciDraw。<https://scidraw.io/>。可以下载矢量图。
 
-* OpenScienceArt。<https://openscienceart.com/>。可以下载矢量图。
+* sciicons。<https://www.sciicons.com/>。可以下载矢量图。
 
 * AlphaFold Protein Structure Database。<https://alphafold.ebi.ac.uk/>。关于蛋白3D结构的，肯定可以下载相关的图片。
 
